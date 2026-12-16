@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 438｜Ultramarine Open Line: keeps the photograph and redraws its core subject and one companion as two big naive marker doodles side by side on a cool pale grey ground. Even round-tip lines in one saturated electric ultramarine stay open inside, with dot clusters instead of solid masses and one scribble-hatched patch as the only dark focus. The pair is offset on a central axis, picture above words, in one small cluster with wide even margins and no decoration in the blank. A few short lines of dialogue name an object in the drawing, pale in the same ink except that name in full colour, any language, Chinese in simplified characters, like words on a little game screen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-438 or asks for an electric ultramarine open-line doodle, marker dot clusters, or a small game-screen object line from a photo.",
+  "short_description": "群青空线：把照片的主体和一件伴随物收成电光群青的空心简笔，底下配一句小游戏对白",
+  "zh-CN": {
+    "name": "群青空线",
+    "tagline": "把照片的主体和一件伴随物收成电光群青的空心简笔，底下配一句小游戏对白。",
+    "look": "上半留着原照片，主体和旁边那件东西的模样与光线都在。下半是冷调浅灰底上的单色马克笔稚拙线描，核心主体和一件伴随物件收成简笔大形，左右错开、并肩而立；线是等粗的圆头单线，轮廓里面留空，团块改成点阵，形体全靠这一根线成立，只有一处乱线排涂压成唯一的重色，颜色锁在高饱和的电光群青蓝上，跟高调冷灰底清脆对比。图在上、字在下，整组图文收成中央一小簇，空白明显多于图文，页边距匀齐，空白处不加任何装饰。画下居中几行小字，是一句点名画中物件的对白，不写感悟，像小游戏屏幕上的字，同色淡调，只有物件名是满色；文字不限语种，用到中文时一律用简体。",
+    "traits": [
+      "电光群青等粗单线",
+      "轮廓留空与点阵",
+      "一处乱线重色",
+      "冷灰底上的小簇留白",
+      "小游戏屏幕对白"
+    ],
+    "good": [
+      "轮廓清楚、旁边正好有一件东西的主体：一个人、一只狗、一扇门、一把椅子",
+      "静物和植物：一瓶柠檬、一盆绿植、一只小黄鸭",
+      "能收成两件大形的简单场景：雪地里的一棵树、白墙上的花和门"
+    ],
+    "poor": [
+      "要画出整间屋子、整条街或一群人的需求，画面只留主体和一件伴随物",
+      "想要多色、实心填满、线条粗细变化，或在空白处加装饰的需求",
+      "想写感悟、标题或长段说明的需求，字只是一句点名物件的对白"
+    ]
+  },
+  "en": {
+    "name": "Ultramarine Open Line",
+    "tagline": "Redraws the subject and one object as open ultramarine doodles, with a short game-screen line.",
+    "look": "The upper half keeps the photograph, with the subject, the thing beside it, and the light still there. The lower half is a single-colour naive marker doodle on a cool pale grey ground: the core subject and one companion become big open shapes standing side by side and offset left and right, drawn with even-weight round-tip lines in one saturated electric ultramarine, insides left empty, dot clusters in place of solid masses, and one scribble-hatched patch as the only dark focus, crisp against the high-key cool grey. Picture sits above the words, and the whole group gathers into a small cluster at the centre, with clearly more empty space than content, even margins, and nothing decorative in the blank. A few short lines centred under the drawing form one line of dialogue naming an object, not a reflection, like the words on a little game screen: a pale tint of the same ink, only the object's name in full colour, any language, and simplified characters when Chinese is used.",
+    "traits": [
+      "Even ultramarine single line",
+      "Open shapes and dot clusters",
+      "One scribbled dark focus",
+      "Small cluster on cool grey",
+      "Game-screen object dialogue"
+    ],
+    "good": [
+      "A clear subject with one thing beside it: a person, a dog, a door, a chair",
+      "Still lifes and plants: a bottle of lemons, a potted plant, a rubber duck",
+      "A simple scene that can become two large shapes: a tree in snow, flowers by a door"
+    ],
+    "poor": [
+      "A whole room, a full street, or a crowd, since only the subject and one companion remain",
+      "A request for many colours, solid fills, uneven line weight, or decoration in the blank",
+      "A request for a reflection, a title, or a long caption, since the words are one line of dialogue naming an object"
+    ]
+  },
+  "ja": {
+    "name": "群青の空線",
+    "tagline": "写真の主体と隣の一つを、群青一色の開いた線描にし、小さなゲーム画面のような短いセリフを添えます。",
+    "look": "上半分は元の写真のまま、主体とそばの一つの姿と光が残ります。下半分は冷たい薄い灰色の地に、マーカーで描いた単色の稚拙な線描で、中心の主体と伴う物を左右にずらして並べた大きな簡筆にし、太さの揃った丸いペン先の単線、中を空けた輪郭、塊の代わりの点、そして一か所だけの乱線の塗りを唯一の暗い焦点として、飽和した鮮やかな群青を高調の冷たい灰色とくっきり対比させます。図は上、字は下、図と文は中央の小さなまとまりに収まり、余白のほうが明らかに多く、周囲の余白は揃い、空白に飾りはありません。絵の下、中央の短い数行は絵の中の物の名を呼ぶセリフで、感想は書かず、小さなゲーム画面の文字のように同じインクの淡い色、物の名だけが濃く、言葉の種類は限らず、中国語なら簡体字です。",
+    "traits": [
+      "鮮やかな群青の等しい単線",
+      "中を空けた形と点の集まり",
+      "一か所だけの乱線の焦点",
+      "冷たい薄灰の大きな余白",
+      "ゲーム画面のような短いセリフ"
+    ],
+    "good": [
+      "輪郭がはっきりし、そばに一つある主体：人、犬、扉、椅子",
+      "静物と植物：レモンと瓶、鉢植え、ゴムのアヒル",
+      "大きな形二つに収まる簡単な場面：雪の中の木、白い壁の花と扉"
+    ],
+    "poor": [
+      "部屋全体、通り全体、大勢の人を描きたい場合（残るのは主体と伴う一つだけです）",
+      "多色、塗り潰し、線の太さの変化、余白の装飾を足したい場合",
+      "感想、題、長い説明を書きたい場合（文字は物の名を呼ぶ一つのセリフだけです）"
+    ]
+  },
+  "ko": {
+    "name": "군청 빈선",
+    "tagline": "사진의 주체와 곁의 물건 하나를 군청 한 색의 빈 선으로 줄이고, 작은 게임 화면 같은 짧은 대사를 붙입니다.",
+    "look": "위쪽은 원래 사진으로, 주체와 곁의 물건, 빛이 그대로 남습니다. 아래쪽은 차고 옅은 회색 바닥 위의 단색 마커로 그린 소박하고 어리숙한 선화로, 핵심 주체와 함께하는 물건 하나를 좌우로 비껴 나란히 선 큰 간필 형태로 줄이고, 굵기가 고른 둥근 촉의 한 줄, 안을 비운 윤곽, 덩어리 대신의 점, 한곳만 긁어 칠한 유일한 진한 초점으로, 채도 높은 선명한 군청을 높은 조의 차가운 회색과 산뜻하게 대비합니다. 그림이 위, 글자가 아래이며, 그림과 글은 중앙의 작은 덩어리로 모이고, 빈자리가 분명히 더 많으며, 가장자리 여백은 고르고, 빈곳에 장식은 없습니다. 그림 아래 가운데의 짧은 몇 줄은 그림 속 물건 이름을 부르는 한 마디 대사로, 감상을 쓰지 않고, 작은 게임 화면의 글자처럼 같은 잉크의 옅은 색이며 물건 이름만 진하고, 언어는 가리지 않으며 중국어는 간체입니다.",
+    "traits": [
+      "선명한 군청의 고른 단선",
+      "속을 비운 형태와 점 무리",
+      "한곳뿐인 긁힌 진한 초점",
+      "차가운 옅은 회색의 넓은 여백",
+      "게임 화면 같은 짧은 대사"
+    ],
+    "good": [
+      "윤곽이 분명하고 곁에 물건이 하나 있는 주체: 사람, 개, 문, 의자",
+      "정물과 식물: 레몬과 병, 화분, 고무 오리",
+      "큰 형태 둘로 줄어드는 단순한 장면: 눈밭의 나무, 흰 벽의 꽃과 문"
+    ],
+    "poor": [
+      "방 전체, 거리 전체, 여러 사람을 그리고 싶은 경우(주체와 곁의 하나만 남습니다)",
+      "여러 색, 속을 채운 면, 굵기가 다른 선, 빈곳의 장식을 원하는 경우",
+      "감상, 제목, 긴 설명을 쓰고 싶은 경우(글은 물건 이름을 부르는 한 마디 대사입니다)"
+    ]
+  },
+  "ar": {
+    "name": "الخط اللازوردي المفتوح",
+    "tagline": "يختزل العنصر الأساسي وشيئاً واحداً إلى جواره في رسم خطي ساذج مفتوح بلون لازوردي كهربائي، مع حوار قصير كشاشة لعبة.",
+    "look": "يبقى النصف العلوي الصورة الأصلية، بهيئة العنصر والشيء الذي إلى جواره وضوئهما. يصير النصف السفلي رسماً خطياً ساذجاً بقلم ماركر بلون واحد على أرضية رمادية باردة فاتحة: يُختزل العنصر الأساسي وشيء يرافقه إلى أشكال كبيرة مبسّطة تقف جنباً إلى جنب مع إزاحة إلى اليسار واليمين، بخط واحد متساوي السماكة ذي رأس مستدير، وداخل مفتوح، ونقاط بدل الكتل المصمتة، وبقعة واحدة من خطوط مشوّشة هي البؤرة الداكنة الوحيدة، بلون لازوردي كهربائي شديد الإشباع يتباين بوضوح مع الرمادي البارد الفاتح. تقع الصورة فوق الكلام، وتجتمع الصورة والنص في مجموعة صغيرة في الوسط، والفراغ أوضح من المحتوى، والهوامش متساوية، ولا زخرفة في المساحات الفارغة. تحت الرسم أسطر قصيرة في الوسط، حوار واحد يسمّي شيئاً في الرسم بلا تأمّل، ككلمات شاشة لعبة صغيرة، بلون الحبر نفسه باهتاً واسم الشيء وحده مشبعاً، بأي لغة، وبالأحرف الصينية المبسطة حين تُستخدم الصينية.",
+    "traits": [
+      "خط واحد متساوٍ بلون لازوردي كهربائي",
+      "أشكال مفتوحة وتجمعات نقاط",
+      "بقعة خطوط مشوّشة واحدة",
+      "فراغ واسع على رمادي بارد",
+      "حوار قصير كشاشة لعبة"
+    ],
+    "good": [
+      "عنصر واضح وإلى جواره شيء واحد: شخص، كلب، باب، كرسي",
+      "طبيعة صامتة ونبات: ليمون وزجاجة، نبتة في أصيص، بطة مطاطية",
+      "مشهد بسيط يُختزل إلى شكلين كبيرين: شجرة في الثلج، زهر وباب على جدار أبيض"
+    ],
+    "poor": [
+      "طلب غرفة كاملة أو شارع كامل أو حشد، إذ لا يبقى إلا العنصر وشيء واحد يرافقه",
+      "طلب ألوان عدة أو تعبئة مصمتة أو خط متفاوت السماكة أو زخرفة في الفراغ",
+      "طلب تأمّل أو عنوان أو شرح طويل، إذ النص حوار واحد يسمّي شيئاً في الرسم"
+    ]
+  }
+}
