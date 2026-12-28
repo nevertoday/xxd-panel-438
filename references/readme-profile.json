@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 438｜Ultramarine Open Line: keeps the photograph and redraws its core subject and one companion as two big naive marker doodles side by side on a cool pale grey ground. Even round-tip lines in one saturated electric ultramarine stay open inside, with dot clusters instead of solid masses and one scribble-hatched patch as the only dark focus. The pair is offset on a central axis, picture above words, in one small cluster with wide even margins and no decoration in the blank. A few short lines of dialogue name an object in the drawing, pale in the same ink except that name in full colour, any language, Chinese in simplified characters, like words on a little game screen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-438 or asks for an electric ultramarine open-line doodle, marker dot clusters, or a small game-screen object line from a photo.",
-  "short_description": "群青空线：把照片的主体和一件伴随物收成电光群青的空心简笔，底下配一句小游戏对白",
+  "short_description": "电光蓝涂鸦·等粗圆头线·掌机对话窗：把照片的主体和一件伴随物收成电光群青的空心简笔，底下配一句小游戏对白",
   "zh-CN": {
-    "name": "群青空线",
+    "name": "电光蓝涂鸦·等粗圆头线·掌机对话窗",
+    "old_name": "群青空线",
+    "open": "冷灰底子正中间缩着一簇电光蓝的简笔涂鸦，底下配两行小字。浅蓝句子里把物件名标成满色蓝，像弹出来的小游戏对话框。",
+    "points": [
+      {
+        "title": "屋顶冒出的提示音",
+        "text": "红谷仓那张，电光蓝直接替掉了红墙，只把门洞涂实了。屋顶挑着三根短线，日文写着发现红农场和栅栏，房子其实没动，光凭头顶那三笔，你就觉得提示音刚响起。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "跟单车比高的麦穗",
+        "text": "麦田单车那张，单车和一株麦穗并排站着，大小差不离。底下小字还正经邀你去麦田骑车。就这么一凑，一根小麦穗直接成了跟单车平起平坐的搭档。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "新手写单色涂鸦，常让模型把暗部全涂实。改法是把轮廓里面留空，用圆点代替团块。整张图只挑树根或门洞一小处用乱线涂实。重色收在一处，画面就清脆透气。",
+    "trick_prompt": "冷灰底电光蓝马克笔涂鸦，等粗圆头线画两样简笔物件并肩而立，轮廓留空、点阵代块面，仅一处乱线涂实；底下配两三行淡蓝对白，仅物件名满色。",
+    "when": "照片里有两样东西能凑成一对的时候用：树和雪堆、单车和麦穗，或者裹着毛毯的狗。",
     "tagline": "把照片的主体和一件伴随物收成电光群青的空心简笔，底下配一句小游戏对白。",
     "look": "上半留着原照片，主体和旁边那件东西的模样与光线都在。下半是冷调浅灰底上的单色马克笔稚拙线描，核心主体和一件伴随物件收成简笔大形，左右错开、并肩而立；线是等粗的圆头单线，轮廓里面留空，团块改成点阵，形体全靠这一根线成立，只有一处乱线排涂压成唯一的重色，颜色锁在高饱和的电光群青蓝上，跟高调冷灰底清脆对比。图在上、字在下，整组图文收成中央一小簇，空白明显多于图文，页边距匀齐，空白处不加任何装饰。画下居中几行小字，是一句点名画中物件的对白，不写感悟，像小游戏屏幕上的字，同色淡调，只有物件名是满色；文字不限语种，用到中文时一律用简体。",
     "traits": [
